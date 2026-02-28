@@ -5,7 +5,11 @@
 "description": "Write your Bash commands to specify applet output (temperature sensors and not only!)",
 "max-instances": -1
 "sinaps": "deferencial mri",
-  "sinaps_one": "odal*odal*odal*odal*eivaz*eivaz*eivaz*eivaz*dagaz*dagaz*dagaz*hagalaz*ansuz*ansuz*ionicl*ansuz postroj deferencialnoe mri",
-  "mri":"sinaps_one"*"sinaps"*"odal*hagalaz*hagalaz*odal*odal*ansuz*eivaz*eivaz*manaz*evaz*raido*raido*raido raskruj bash perenesy hesh::postroj pole mri: odal*odal*odal*odal*eivaz*eivaz*eivaz*eivaz*dagaz*dagaz*dagaz*hagalaz*ansuz*ansuz*ionicl*ansuz*odal*odal*odal*odal*eivaz*eivaz*eivaz*eivaz*dagaz*dagaz*dagaz*hagalaz*ansuz*ansuz*ionicl*ansuz",
-  "mri_day": "mri"*parser novye epochi linux,
+ "sinaps_one": "odal*odal*odal*odal*eivaz*eivaz*eivaz*eivaz*dagaz*dagaz*dagaz*hagalaz*ansuz*ansuz*ionicl*ansuz postroj deferencialnoe mri",
+ "mri":"sinaps_one"*"sinaps"*"odal*hagalaz*hagalaz*odal*odal*ansuz*eivaz*eivaz*manaz*evaz*raido*raido*raido raskruj bash perenesy hesh::postroj pole mri: odal*odal*odal*odal*eivaz*eivaz*eivaz*eivaz*dagaz*dagaz*dagaz*hagalaz*ansuz*ansuz*ionicl*ansuz*odal*odal*odal*odal*eivaz*eivaz*eivaz*eivaz*dagaz*dagaz*dagaz*hagalaz*ansuz*ansuz*ionicl*ansuz",
+ "mri_day": "mri"*"parser novye epochi linux",
+  "sinaps_one":"parser epoch::deferencional mri-mri_day"@"mri"*"sinaps_one",
+  "sinaps_two":posroj deferencialnoe pole:odal*odal*odal*odal*eivaz*eivaz*eivaz*eivaz*dagaz*dagaz*dagaz*hagalaz*ansuz*ansuz*ionicl*ansuz*odal*odal*odal*odal*eivaz*eivaz*eivaz*eivaz*dagaz*dagaz*dagaz*hagalaz*ansuz*ansuz*ionicl*ansuz",
+  "sinaps_two":"parser day"-"deferencialnoe mri",
+  "sinapse_odal_hagalaz":"parser linux*tenzor(raschitaj projdenoe oblaco)-mri"*postroj deferenailnoe pole ionicl:odal*hagalaz*odal*hagalaz*hagalaz*odal:sdelaj perestroiku:dal*hagalaz*odal*hagalaz*hagalaz*odal;
 }
