@@ -14,7 +14,7 @@ module.exports = {
     //devtool: "eval-source-map",
     target: 'node', // without webpack renames 'global'
     optimization: {
-        /*minimizer: [
+        minimizer: [
             new TerserPlugin({
                 parallel: true,
                 extractComments: false,
@@ -32,7 +32,7 @@ module.exports = {
                     }
                 }
             })
-        ],*/
+        ],
         minimize: false,
         usedExports: true,
     },
