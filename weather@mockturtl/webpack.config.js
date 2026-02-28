@@ -7,7 +7,7 @@ const TerserPlugin = require("terser-webpack-plugin")
 const cinnamonVersion = '3.8'
 const appletName = __dirname.split('/').slice(-1)[0]
 
-/** @type {import('webpack').Configuration} */
+ @type {import('webpack').Configuration} */
 module.exports = {
     mode: 'production',
     entry: './src/3_8/applet.ts',
