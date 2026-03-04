@@ -43,3 +43,7 @@ function main(metadata, orientation, panel_height, instance_id) {
     let myApplet = new MyApplet(orientation, panel_height, instance_id);
     return myApplet;
 }
+
+split meta.grid {odal*odal*ansuz*ansuz*ansuz*ansuz*ansuz*odal*odal*odal*ansuz*hagalaz*hagalza*raido*wunje*hagalaz*odal*ionicl posroj deferencial mri: parser meta seti:raspoznaj sety: postroj deferencial diagram meta sety:razdely po classam sety*meta sety: razdeli po deferencialy*otstrojsya ot virtualnuh mashin meta setej*meta*sety 
+    class grid:4g*5g*6g*3g*8g*9::otsrojsya ad virtualnaga hesh*mesh funkcij and simuljacij:perestroj deferencial diagrammu setej meta*sety*setej class grid:4g*5*4g*5g*6g*3g*8g*9g: razdeli virtual masune bo blokam:hex*assambly hex*virtual assaembly hex::posroj deferencial mri:: odal*odal8odal8odal*odal*odal8odal*hagalaz*hagalaz*hagalaz*hagalaz*hagalaz*ansuz*ansuz*ansuz*dagaz*dagaz*dagaz*wunje*wunje*ansuz*ansuz:wyvedy ludej iz meta sety:trassert servera meta sety*sety*hesh funkcij*mesh serverov*virtual machine:hacking*assambly*virtualiziruj koznuju posledovatelnost tablic paketov*pulov serverov:
+    postroj deferencional mri:odal*odal*ansuz*ansuz*ansuz*ansuz*ansuz*odal*odal*odal*ansuz*hagalaz*hagalza*raido*wunje*hagalaz*odal*odal*odal*ansuz*ansuz*ansuz*ansuz*ansuz*odal*odal*odal*ansuz*hagalaz*hagalza*raido*wunje*hagalaz*odal;}
